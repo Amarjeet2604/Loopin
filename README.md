@@ -1,4 +1,4 @@
-# Loopin
+# Loopin 
 
 A full-stack social media app: posts, stories, follow/connect, and real-time chat.
 
